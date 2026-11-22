@@ -49,6 +49,13 @@ window.LENTE = {
       sub: "De Ginny a Sonhadora: quem cada conto homenageia, quem narra, como a história anda e o que pode cair na prova — tudo numa página.",
       pdf: "mapas/aula-06-b95acc.pdf",
       preview: "previews/aula-06.jpg"
+    },
+    "07": {
+      kicker: "Aula 07 · Vestibular UFSC/IFC 2027",
+      titulo: "Resumo em esquema: O Irmão Alemão, de Chico Buarque",
+      sub: "O autor, a obra, a origem do livro, os personagens, o enredo capítulo a capítulo e o que guardar para a prova — tudo numa página.",
+      pdf: "mapas/aula-07-3bbeb5.pdf",
+      preview: "previews/aula-07.jpg"
     }
   }
 };
