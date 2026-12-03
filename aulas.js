@@ -56,6 +56,13 @@ window.LENTE = {
       sub: "O autor, a obra, a origem do livro, os personagens, o enredo capítulo a capítulo e o que guardar para a prova — tudo numa página.",
       pdf: "mapas/aula-07-3bbeb5.pdf",
       preview: "previews/aula-07.jpg"
+    },
+    "08": {
+      kicker: "Aula 08 · Vestibular UFSC/IFC 2027",
+      titulo: "Mapa mental: Clara dos Anjos, de Lima Barreto",
+      sub: "O autor, o contexto, o pré-modernismo, o narrador, os personagens, o enredo e os temas — tudo numa página.",
+      pdf: "mapas/aula-08-2afc77.pdf",
+      preview: "previews/aula-08.jpg"
     }
   }
 };
